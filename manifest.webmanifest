@@ -1,0 +1,16 @@
+{
+  "name": "Enemy Action Rules Assistant",
+  "short_name": "EA Rules",
+  "description": "Rules desk for Compass Games' Enemy Action: Ardennes and Kharkov. Two Player and solo rulebooks, calendar, daily sequence, combat chit helper, charts and Ask. Works offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#4b5a23",
+  "theme_color": "#4b5a23",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
