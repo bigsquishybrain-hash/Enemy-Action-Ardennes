@@ -4,7 +4,7 @@
    data/charts.js (EA_CHARTS), data/books.js (EA_BOOKS page scans). app.js is assembled from tools/src/p*.js by tools/assemble.py. */
 (function(){
 "use strict";
-var VERSION = "1.0.0";
+var VERSION = "1.0.1";
 var D = document, ALL = window.EA_RULES || {}, ADD = window.EA_ADD || {}, SRCF = window.EA_SRC || {}, CH = window.EA_CHARTS || [], BK = window.EA_BOOKS || {};
 function $(id){ return D.getElementById(id); }
 function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]; }); }
